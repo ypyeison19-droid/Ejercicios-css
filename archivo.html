@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica CSS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <p>Soy un párrafo.</p>
+
+    <p class="my_class">¡Igual que yo!</p>
+
+    <p id="my_id">Al igual que yo</p>
+
+    <div>
+        <p>Este párrafo está dentro de un div.</p>
+    </div>
+
+    <p>Este párrafo está fuera del div.</p>
+
+    <button>Soy un botón</button>
+
+    <p>Yo también soy un párrafo</p>
+
+
+<div id="firt">Soy el primer div. 
+</div>
+<div id="second">Soy el segundo div.
+</div>
+<div id="third">Soy el tercer div.
+</div>
+
+
+
+<div id="first">Soy el primer div.
+</div>
+<div id="second">Soy el segundo div.
+</div>
+
+
+<div style="background-color: #fd8c55;"
+width="200px" height="200px">Soy un div con estilo en línea.
+</div>
+
+
+
+<h1>Listas</h1>
+
+<ul>
+    <li>Elemento 1</li>
+    <li>Elemento 2</li>
+</ul>
+
+<ol>
+    <li>Elemento ordenado 1</li>
+    <li>Elemento ordenado 2</li>
+</ol>
+
+<p class="instructions-container">
+    <label for="zip">
+        Zip Code
+        <span class="instructions">5 Digits</span>
+    </label>
+
+    <input type="text" id="zip" maxlength="5" pattern="[0-9]{5}">
+</p>
+
+
+<label for="areacode">
+    Phone *
+    <span class="hidden">Area Code</span>
+</label>
+<input required type="tel" id="areacode" maxlength="3">
+
+<label for="threedigits" class="inline">
+    <span class="hidden">First Three Phone Digits</span>
+</label>
+<input required type="tel" id="threedigits" maxlength="3">
+
+<label for="fourdigits" class="inline">
+    <span class="hidden">Last Four Phone Digits</span>
+</label>
+<input required type="tel" id="fourdigits" maxlength="4">
+
+</body>
+</html>

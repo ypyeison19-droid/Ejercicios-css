@@ -1,0 +1,124 @@
+p {
+    color: blue;
+    font-family: Arial, sans-serif;
+}
+
+.my_class {
+    color: rgb(0, 255, 213);
+    font-size: 20px;
+}
+
+#my_id {
+    color: green;
+    font-weight: bold;
+}
+
+div p {
+    color: red;
+    font-style: italic;
+}
+
+button {
+    background-color: black;
+    color: lime;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#first {
+    background-color: red;
+    width: auto;
+    font-family: Arial;
+}
+
+#second {
+    background-color: #19A5BD;
+    width: 200%;
+    font-family: 'Times New Roman', 
+}
+
+#third {
+    background-color: rgb(253, 143, 85);
+    width: 50%;
+    font-family: 'Courier ', 
+}
+
+div {
+    margin: 10%;
+    padding: 5px;
+}
+
+/* Ya que ya la primera #primera regla esta comentada , el estilo para el primer div deshabilitado */
+
+/* #first {
+    background-color: red;
+    width: auto;
+    font-family: Arial;
+} */
+
+#second {
+    background-color: #19A5BD;
+    width: 200%;
+    font-family: 'Times New Roman', 
+}
+div {
+    margin: 10%;
+    padding: 5px;
+}
+
+h1 {
+    color: lime;
+}
+
+ul {
+    color: cyan;
+}
+
+ol {
+    color: yellow;
+}
+
+li {
+    margin: 8px 0;
+}
+
+.instructions {
+    position: relative;
+    top: 1.6em;
+    display: block;
+    color: lime;
+    font-size: 14px;
+}
+
+.instructions-container {
+    margin-bottom: 2em;
+}
+
+.instructions-container label {
+    margin-bottom: -1.2em;
+    display: block;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid cyan;
+    border-radius: 6px;
+}
+.hidden {
+    position: absolute;
+    left: -10000px;
+}
+
+.inline {
+    display: inline;
+}
+
+input {
+    width: 70px;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 6px;
+    border: 1px solid cyan;
+}
